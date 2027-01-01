@@ -110,7 +110,7 @@ To preserve state across chat clears or long breaks, the middleware maintains a 
 ```json
 {
   "session_id": "c7c58021-d0da-4077",
-  "workspace_root": "/home/ahad/Documents/Agentic Coding",
+  "workspace_root": "/path/to/your/workspace",
   "last_updated": "2026-06-09T05:00:00Z",
   "current_goal": "Implement JWT authentication in user service",
   "git_commit_anchor": "a1b2c3d4e5f6",

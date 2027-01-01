@@ -4,7 +4,7 @@
 # ==========================================================================
 set -e
 
-WORKSPACE_DIR="/home/ahad/Documents/Agentic Coding"
+WORKSPACE_DIR="${PROJECT_DIR:-$(cd "$(dirname "$0")" && pwd)}"
 cd "$WORKSPACE_DIR"
 
 echo "=== Initializing Git Repository ==="
